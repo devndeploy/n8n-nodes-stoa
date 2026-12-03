@@ -310,7 +310,7 @@ export class Stoa implements INodeType {
 		const resource = this.getNodeParameter('resource', 0) as string;
 		const operation = this.getNodeParameter('operation', 0) as string;
 		const credentials = await this.getCredentials('stoaApi');
-		const baseUrl = String(credentials.baseUrl || 'https://app.stoa.legal').replace(/\/+$/u, '');
+		const baseUrl = String(credentials.baseUrl || 'https://my.stoa.legal').replace(/\/+$/u, '');
 
 		for (let i = 0; i < items.length; i++) {
 			try {
