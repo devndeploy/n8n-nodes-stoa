@@ -59,7 +59,7 @@ export class LmChatStoa implements INodeType {
 
 	async supplyData(this: ISupplyDataFunctions, itemIndex: number): Promise<SupplyData> {
 		const credentials = await this.getCredentials('stoaApi');
-		const baseUrl = String(credentials.baseUrl || 'https://app.stoa.legal').replace(/\/+$/u, '');
+		const baseUrl = String(credentials.baseUrl || 'https://my.stoa.legal').replace(/\/+$/u, '');
 		const sources = this.getNodeParameter('sources', itemIndex, []) as StoaChatSource[];
 		const request = async (
 			body: StoaChatRequest,

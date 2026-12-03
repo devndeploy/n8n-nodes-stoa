@@ -47,7 +47,7 @@ migrate to **Stoa Chat Model** plus n8n's **AI Agent**.
 ## Credentials
 
 Both nodes use the same **Stoa API** credential. Set the API key created in Stoa
-settings. The API base URL defaults to `https://app.stoa.legal`; change it only
+settings. The API base URL defaults to `https://my.stoa.legal`; change it only
 for local development. For step-by-step instructions, see the [Stoa documentation](https://www.stoa.legal/docs/getting-started/how-to-create-api-key).
 
 ## Compatibility

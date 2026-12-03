@@ -20,7 +20,7 @@ export class StoaApi implements ICredentialType {
 			displayName: 'API Base URL',
 			name: 'baseUrl',
 			type: 'string',
-			default: 'https://app.stoa.legal',
+			default: 'https://my.stoa.legal',
 			description: 'Use the local Stoa server URL only for local development',
 		},
 		{
